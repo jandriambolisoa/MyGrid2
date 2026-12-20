@@ -6,7 +6,7 @@
 
 **MyGrid** is a motorsport prediction game built with a Python FastAPI backend and a React Native mobile app.
 
-> **⚠️ Project in active development.**
+> **⚠️ Project is no longer active.**
 
 ![Copyright 2026 All rights reserved](https://img.shields.io/badge/©️%202026%20All%20rights%20reserved-8888bb)
 
